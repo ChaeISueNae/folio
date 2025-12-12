@@ -5,8 +5,8 @@ const mainProjects = [
   {
     title: "포트폴리오",
     content: "프론트엔드 개발자 채아진의 포트폴리오 입니다.",
-    website: "#",
-    github: ""
+    website: "",
+    github: "https://github.com/ChaeISueNae/folio"
   },
     {
     title: "헬스커뮤니티",
