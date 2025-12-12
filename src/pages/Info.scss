@@ -1,0 +1,40 @@
+
+
+.info-main-content {
+  overflow:hidden;
+  margin:50px;
+  display: flex;
+  align-items: start;
+  justify-content: center;
+  gap: 70px;
+}
+
+.myPicture-container {
+  width: 200px;
+  min-width: 200px;
+  flex-grow: 0;
+  flex-shrink: 1;
+
+  padding-top: 40px;
+}
+
+.myPicture {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: top;
+  // margin-bottom: 400px;
+}
+
+.info-main-content-text {
+  text-align: justify;
+  div {
+  margin-bottom: 40px;
+  }
+  h2 {
+  color: #022859;
+  font-weight: bold;
+  }
+}
+

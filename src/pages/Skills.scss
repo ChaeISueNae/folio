@@ -1,0 +1,65 @@
+$mc: #022859;
+
+.skillsJs{
+    display: flex;
+    gap:20px;
+}
+
+.skills-stack-container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap:20px;
+}
+.skills-stack-icon-item{
+    width: 50px;
+    height: 50px;
+}
+
+.title-list{
+    font-size:30px;
+    font-weight: 650;
+    color: $mc;
+}
+
+.skills-stack-content{
+    width:800px;
+    height:150px;
+    background-color: white;
+    border-radius:10px;
+    p{
+        font-size:15px;
+        font-weight:450;
+        padding: 5px 15px 5px 15px;
+    }
+}
+.skills-stack-icon{
+    display: flex;
+    padding: 20px;
+}
+.skills-stack-icon-item{
+    padding:10px;
+}
+
+.skills-category-container-item p{
+    padding:5px;
+    min-width:157px;
+}
+.skills-line{
+    width:1px;
+    height:300px;
+    margin-top:31px;
+    background-color: $mc;
+    margin-right:20px;
+}
+.skills-category-selected{
+    border-left: 5px solid $mc;
+    padding-left:4px;
+    p{
+    font-weight:1000;
+    }
+}
+p{
+    cursor: default;
+}
